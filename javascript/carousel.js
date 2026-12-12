@@ -65,7 +65,7 @@ function toggleDetails(projectId, btn) {
      project6: {
       bg: 'linear-gradient(to right, #0f1c2e 40%, #5b82a6 60%, #e8f1f8 100%)',
       h2Color: '#13294b',
-      pColor: '1e3a5f',
+      pColor: '#1e3a5f',
       shadow: '0 4px 12px rgba(0, 0, 0, 0.6)', // sombra
     }
   };
